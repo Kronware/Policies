@@ -55,9 +55,14 @@ This document does not submit the declaration for you.
   the Kronware Firebase project (`kronware-7f5be`). Crash data is kept for
   90 days. See
   [Firebase privacy](https://firebase.google.com/support/privacy).
-- **Advertising.** Unity LevelPlay with ironSource Ads shows interstitials
-  between maps, and one rewarded ad after a real unlock. The App has no
-  in-app consent dialog. Users can use Android's advertising-ID controls and
+- **Advertising.** Unity LevelPlay with ironSource Ads, Unity Ads, and Google
+  AdMob shows interstitials
+  between maps, and one rewarded ad after a real unlock. Before LevelPlay
+  starts, the App asks once whether to allow personalized ads. The choice is
+  saved locally, passed to LevelPlay's consent and "do not sell" settings, and
+  can be changed in **Settings > Privacy**. This in-app prompt is not a
+  Google-certified CMP. Users can also use Android's advertising-ID controls
+  and
   [Unity's privacy choices](https://unity.com/legal/game-player-and-app-user-privacy-policy).
   Add a certified CMP before a broad EEA/UK rollout. Test ads do not imply that
   the SDK collects no data.
@@ -72,6 +77,8 @@ This document does not submit the declaration for you.
 | `ACCESS_NETWORK_STATE` | Checking connectivity before ad requests (LevelPlay) and crash uploads (Firebase) |
 | `com.google.android.gms.permission.AD_ID` | Advertising-ID access for ad delivery and measurement, where available and permitted |
 | `ACCESS_ADSERVICES_ATTRIBUTION` | Android Privacy Sandbox attribution APIs used by the advertising SDK |
+| `ACCESS_ADSERVICES_TOPICS` | Android Privacy Sandbox Topics API used by the Google Mobile Ads SDK |
+| `READ_BASIC_PHONE_STATE` | Basic cellular network state used by the Google Mobile Ads SDK |
 | `VIBRATE` | Haptic feedback during gameplay |
 
 ---

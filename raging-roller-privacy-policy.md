@@ -47,7 +47,7 @@ profile visibility settings control who can see your scores. You can play
 without signing in.
 
 ### Advertising
-The App shows advertisements through **Unity LevelPlay with ironSource Ads**,
+The App shows advertisements through **Unity LevelPlay with ironSource Ads, Unity Ads, and Google AdMob**,
 which mediates advertising networks. Unity/ironSource and its advertising
 partners may collect the following data for ad delivery, measurement, fraud
 prevention, and service reliability:
@@ -65,6 +65,14 @@ advertising SDK collects no data.
 
 To limit personalised advertising, use your device's advertising-ID controls
 (**Settings > Privacy > Ads** on most Android devices) and the opt-out choices
+described in Unity's policy.
+
+Before the advertising SDK starts for the first time, the App asks whether you
+allow **personalized** ads or want **non-personalized** ads only. Your choice is
+saved on your device and passed to LevelPlay through its consent and
+"do not sell" settings. You can change it at any time in **Settings > Privacy**.
+Choosing non-personalized ads doesn't remove ads, and it doesn't guarantee that
+no data is processed. Ad delivery, measurement and fraud prevention continue as
 described in Unity's policy.
 
 ---
