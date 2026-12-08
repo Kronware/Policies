@@ -1,6 +1,6 @@
 # Privacy Policy — Vidlr
 
-**Last updated: October 28, 2026**
+**Last updated: December 8, 2026**
 
 This Privacy Policy explains how the Vidlr app ("the App") handles your information.
 
@@ -18,7 +18,13 @@ The App includes a built-in web browser to help you navigate to video content. Y
 When the App comes into focus, it checks whether the clipboard contains a URL. If a URL is detected, you are offered the option to open it in the browser. The clipboard content is read once and immediately cleared to prevent repeated prompts. No clipboard data is stored or transmitted.
 
 ### Downloaded files
-Videos you choose to download are saved to the folder you select on your device. The App does not upload, share, or transmit any downloaded content.
+Videos you choose to download are saved to the folder you select on your device.
+
+### Casting downloaded videos
+
+Vidlr uses your local network to discover compatible Google Cast, DLNA, and Roku receivers. It uses information such as receiver names and network addresses to list devices and connect to the one you select. Google Cast discovery and session control use Google Play services. Google's handling of information is described in its [Privacy Policy](https://policies.google.com/privacy).
+
+When you cast a downloaded video, the receiver streams the selected file directly from your device over your local network using HTTP. Vidlr may send the video title and playback information to the receiver. Casting does not upload the video to Kronware servers. You can end the stream using **Stop playback** or by disconnecting in Vidlr.
 
 ### Advertising
 The free version of the App uses **Start.io** or **Unity LevelPlay with ironSource Ads**, depending on the installed build. Only the selected provider is initialized for advertising. Pro users do not see ads. The App does not request precise-location or Bluetooth permissions for advertising.
@@ -53,7 +59,6 @@ To limit personalised advertising, use your device's advertising-ID controls and
 - The app does not provide its own account system and does not directly request your email address or phone number
 - The App does not request precise-location access; advertising providers may infer approximate location as described above
 - We do not record or transmit your browsing history to any server
-- We do not upload or share any files downloaded through the App
 - We do not sell your settings, browsing history, or downloaded files; advertising providers' sharing and sale practices and opt-out rights are described in their policies
 
 ---

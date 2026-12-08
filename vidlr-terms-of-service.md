@@ -1,6 +1,6 @@
 # Terms of Service - Vidlr
 
-**Last updated: November 4, 2026**
+**Last updated: December 8, 2026**
 
 These Terms of Service ("Terms") govern your use of Vidlr ("the App"), provided by Kronware ("we", "us", or "our"). By using the App, you agree to these Terms. If you do not agree, stop using and uninstall the App.
 
@@ -10,11 +10,13 @@ You must be at least 13 years old and meet any higher minimum age required by th
 
 ## 2. The App and Your License
 
-Vidlr provides a built-in browser, video-stream detection, and tools to download and manage files on your device. Subject to these Terms, we grant you a limited, non-exclusive, non-transferable license to use the App for lawful purposes. We and our licensors retain ownership of the App; third-party and open-source components remain subject to their respective licenses. These Terms do not restrict rights granted under those licenses or applicable law.
+Vidlr provides a built-in browser, video-stream detection, and tools to download and manage files on your device. You can also cast supported downloaded videos to a compatible receiver on your local network. Subject to these Terms, we grant you a limited, non-exclusive, non-transferable license to use the App for lawful purposes. We and our licensors retain ownership of the App; third-party and open-source components remain subject to their respective licenses. These Terms do not restrict rights granted under those licenses or applicable law.
 
 ## 3. Copyright and Permitted Downloads
 
 You are responsible for ensuring that you have the right to access, download, store, and use any content. Only download content you own, have permission to download, or are otherwise legally entitled to download. Being able to view content or detect its stream does not by itself give you permission to save or redistribute it.
+
+Only cast content you are entitled to play on the chosen receiver. Use receivers and networks you have permission to access. Playback depends on receiver compatibility, file format, and local network conditions.
 
 You must comply with applicable law, copyright and other intellectual-property rights, and the terms of the websites and services you access. Do not use the App to:
 
